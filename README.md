@@ -14,4 +14,4 @@ T.Y.B.Sc. (CS) Agile Process practical using Scrum.
 - GitHub (repository, Projects board, Actions)
 - Markdown for documentation
 ## Branching Strategy
-- `main`: stable code
+- `main`: stable code.
